@@ -1,0 +1,28 @@
+.back {
+  background: linear-gradient(to right, #4b0082, #8a2be2);
+
+}
+.semi-black {
+  background-color: rgba(0,0,0,0.2);
+}
+.clean {
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  p{
+    font-weight: 600;
+    color:rgba(0,0,0,0.6)
+  }
+  h1,h2,h3,h4,h5 {
+    font-weight: 'bold';
+    font-size: x-large;
+  }
+  ul,ol {
+    list-style-type: decimal;
+    list-style-position: inside;
+    li {
+      font-weight: 600;
+      color:rgba(0,0,0,0.6)
+    }
+  }
+}
